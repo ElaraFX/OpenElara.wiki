@@ -14,6 +14,8 @@ QMAKE_CFLAGS_RELEASE_WITH_DEBUGINFO += -O2 -MT -Zi
 
 QMAKE_CFLAGS_DEBUG = -Zi -MTd
 
+使用VS2010提供的命令行工具 "Visual Studio x64 Win64 命令提示(2010)"  
+
 configure -confirm-license -opensource -platform win32-msvc2010 -debug-and-release -static -prefix "D:\qt-static" -qt-sql-sqlite -qt-sql-odbc -plugin-sql-sqlite -plugin-sql-odbc -qt-zlib -qt-libpng -qt-libjpeg -opengl desktop -qt-freetype -no-qml-debug -no-angle -nomake tests -nomake examples -skip qtwebkit
 
 nmake
