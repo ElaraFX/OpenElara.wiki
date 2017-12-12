@@ -52,7 +52,7 @@ nmake install
 2. 设置Qt环境  
 VS Menu => Qt5 => Qt Options => Qt Versions => Add ("D:\qt-static"目录)  
 
-3. 打开ergui工程
+3. 打开ergui工程  
 VS Menu => Qt5 => Open Qt Project File => "E:\T\OpenElara\ergui\ergui.pro"  
 确认VS Menu => Qt5 => Qt Project Setting => Properties => Version = "qt-static"(设置Qt环境里起的名字)  
 
