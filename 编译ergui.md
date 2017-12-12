@@ -46,3 +46,7 @@ nmake install
 ```
 
 # 编译ergui  
+
+1. 安装VS Addin  
+
+2. 打开ergui工程
