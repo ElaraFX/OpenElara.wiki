@@ -49,4 +49,15 @@ nmake install
 
 1. 安装VS Addin  
 
-2. 打开ergui工程
+2. 设置Qt环境  
+VS Menu => Qt5 => Qt Options => Qt Versions => Add ("D:\qt-static"目录)  
+
+3. 打开ergui工程
+VS Menu => Qt5 => Open Qt Project File => "E:\T\OpenElara\ergui\ergui.pro"  
+确认VS Menu => Qt5 => Qt Project Setting => Properties => Version = "qt-static"(设置Qt环境里起的名字)  
+
+4. 添加依赖库  
+C/C++ => 常规 => 附加包含目录 = E:\T\Elara_SDK_1_9_18\include  
+链接器 => 输入 => 附加依赖项 = E:\T\Elara_SDK_1_9_18\lib\liber.lib  
+
+5. 编译
