@@ -61,3 +61,12 @@ C/C++ => 常规 => 附加包含目录 = E:\T\Elara_SDK_1_9_18\include
 链接器 => 输入 => 附加依赖项 = E:\T\Elara_SDK_1_9_18\lib\liber.lib  
 
 5. 编译
+
+# 编译erconsole  
+
+1. 打开erconsole工程  
+VS Menu => Qt5 => Open Qt Project File => "E:\T\OpenElara\erconsole\erconsole.pro"  
+
+2. 添加依赖库  
+C/C++ => 常规 => 附加包含目录 = E:\T\Elara_SDK_1_9_18\include  
+链接器 => 输入 => 附加依赖项 = E:\T\Elara_SDK_1_9_18\lib\liber.lib  
