@@ -16,9 +16,10 @@ http://download.qt.io/archive/vsaddin/qt-vs-addin-1.2.5.exe
 编译Qt需要依赖Python  
 http://downloads.activestate.com/ActivePython/releases/3.5.3.3505/ActivePython-3.5.3.3505-win64-x64-402859.exe  
 
-# 静态编译Qt  
+# 静态编译Qt
+1. 安装ActivePython 3.5.3  
 
-1. 修改配置文件  
+2. 修改配置文件  
 qt-everywhere-opensource-src-5.5.0\qtbase\mkspecs\common\msvc-desktop.conf  
 修改第(**31行到33行**)的三个MD到MT  
 ```
@@ -26,17 +27,21 @@ QMAKE_CFLAGS_RELEASE = -O2 -MT
 QMAKE_CFLAGS_RELEASE_WITH_DEBUGINFO += -O2 -MT -Zi
 QMAKE_CFLAGS_DEBUG = -Zi -MTd
 ```
-2. 配置编译Qt选项  
+3. 配置编译Qt选项  
 使用VS2010提供的命令行工具 "Visual Studio x64 Win64 命令提示(2010)"  
 修改下面命令行里的"D:\qt-static"为自己Qt静态库想放的位置
 ```
 configure -confirm-license -opensource -platform win32-msvc2010 -debug-and-release -static -prefix "D:\qt-static" -qt-sql-sqlite -qt-sql-odbc -plugin-sql-sqlite -plugin-sql-odbc -qt-zlib -qt-libpng -qt-libjpeg -opengl desktop -qt-freetype -no-qml-debug -no-angle -nomake tests -nomake examples -skip qtwebkit
 ```
 
-3. 编译Qt  
+4. 编译Qt  
+```
 nmake  
+```
 一个小时左右
 
-4. 安装Qt静态库到"D:\qt-static"  
+5. 安装Qt静态库到"D:\qt-static"  
+```
 nmake install  
+```
 6分钟左右
