@@ -1,5 +1,6 @@
 windows10 64x
 
+http://rendease.com/#download  
 http://download.qt.io/archive/qt/5.5/5.5.0/single/qt-everywhere-opensource-src-5.5.0.zip
 http://download.qt.io/archive/vsaddin/qt-vs-addin-1.2.5.exe
 http://downloads.activestate.com/ActivePython/releases/3.5.3.3505/ActivePython-3.5.3.3505-win64-x64-402859.exe
