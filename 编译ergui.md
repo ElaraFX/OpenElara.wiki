@@ -70,3 +70,14 @@ VS Menu => Qt5 => Open Qt Project File => "E:\T\OpenElara\erconsole\erconsole.pr
 2. 添加依赖库  
 C/C++ => 常规 => 附加包含目录 = E:\T\Elara_SDK_1_9_18\include  
 链接器 => 输入 => 附加依赖项 = E:\T\Elara_SDK_1_9_18\lib\liber.lib  
+
+# ergui 文件列表  
+shaders  
+1_High.preset  
+2_Normal.preset  
+3_Fast.preset  
+erconsole.exe  
+ergui.exe  
+liber.dll  
+liber_shader.dll  
+
