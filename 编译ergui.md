@@ -45,3 +45,4 @@ nmake
 nmake install  
 ```
 
+# 编译ergui  
