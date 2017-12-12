@@ -34,14 +34,14 @@ QMAKE_CFLAGS_DEBUG = -Zi -MTd
 configure -confirm-license -opensource -platform win32-msvc2010 -debug-and-release -static -prefix "D:\qt-static" -qt-sql-sqlite -qt-sql-odbc -plugin-sql-sqlite -plugin-sql-odbc -qt-zlib -qt-libpng -qt-libjpeg -opengl desktop -qt-freetype -no-qml-debug -no-angle -nomake tests -nomake examples -skip qtwebkit
 ```
 
-4. 编译Qt  
+4. 编译Qt(一个小时左右)  
 ```
 nmake  
 ```
-一个小时左右
 
-5. 安装Qt静态库到"D:\qt-static"  
+
+5. 安装Qt静态库到"D:\qt-static"(6分钟左右)  
 ```
 nmake install  
 ```
-6分钟左右
+
