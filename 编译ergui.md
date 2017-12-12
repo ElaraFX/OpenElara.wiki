@@ -26,19 +26,19 @@ qt-everywhere-opensource-src-5.5.0\qtbase\mkspecs\common\msvc-desktop.conf
 QMAKE_CFLAGS_RELEASE = -O2 -MT
 QMAKE_CFLAGS_RELEASE_WITH_DEBUGINFO += -O2 -MT -Zi
 QMAKE_CFLAGS_DEBUG = -Zi -MTd
-```
+```  
+
 3. 配置编译Qt选项  
 使用VS2010提供的命令行工具 "Visual Studio x64 Win64 命令提示(2010)"  
 修改下面命令行里的"D:\qt-static"为自己Qt静态库想放的位置
 ```
 configure -confirm-license -opensource -platform win32-msvc2010 -debug-and-release -static -prefix "D:\qt-static" -qt-sql-sqlite -qt-sql-odbc -plugin-sql-sqlite -plugin-sql-odbc -qt-zlib -qt-libpng -qt-libjpeg -opengl desktop -qt-freetype -no-qml-debug -no-angle -nomake tests -nomake examples -skip qtwebkit
-```
+```  
 
 4. 编译Qt(一个小时左右)  
 ```
 nmake  
-```
-
+```  
 
 5. 安装Qt静态库到"D:\qt-static"(6分钟左右)  
 ```
