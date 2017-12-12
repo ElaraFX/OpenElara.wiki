@@ -1,28 +1,42 @@
-windows10 64x
 
-http://rendease.com/#download  
+# ergui 依赖库  
+
+1. Elara SDK (渲染核心库)  
+http://rendease.com/#download 
+
+2. Qt 5.5.0 源代码  
+需要静态编译， 这样在不同的系统上不会起冲突   
 http://download.qt.io/archive/qt/5.5/5.5.0/single/qt-everywhere-opensource-src-5.5.0.zip
-http://download.qt.io/archive/vsaddin/qt-vs-addin-1.2.5.exe
-http://downloads.activestate.com/ActivePython/releases/3.5.3.3505/ActivePython-3.5.3.3505-win64-x64-402859.exe
 
-qt-everywhere-opensource-src-5.5.0\qtbase\mkspecs\common\msvc-desktop.conf
+3. Qt For VS插件  
+用VS编译Qt  
+http://download.qt.io/archive/vsaddin/qt-vs-addin-1.2.5.exe  
 
-修改第31 到 33处的三个MD到MT
+4. Python  
+编译Qt需要依赖Python  
+http://downloads.activestate.com/ActivePython/releases/3.5.3.3505/ActivePython-3.5.3.3505-win64-x64-402859.exe  
 
+# 静态编译Qt  
+
+1. 修改配置文件  
+qt-everywhere-opensource-src-5.5.0\qtbase\mkspecs\common\msvc-desktop.conf  
+修改第(**31行到33行**)的三个MD到MT  
+```
 QMAKE_CFLAGS_RELEASE = -O2 -MT
-
 QMAKE_CFLAGS_RELEASE_WITH_DEBUGINFO += -O2 -MT -Zi
-
 QMAKE_CFLAGS_DEBUG = -Zi -MTd
-
+```
+2. 配置编译Qt选项  
 使用VS2010提供的命令行工具 "Visual Studio x64 Win64 命令提示(2010)"  
-
+修改下面命令行里的"D:\qt-static"为自己Qt静态库想放的位置
+```
 configure -confirm-license -opensource -platform win32-msvc2010 -debug-and-release -static -prefix "D:\qt-static" -qt-sql-sqlite -qt-sql-odbc -plugin-sql-sqlite -plugin-sql-odbc -qt-zlib -qt-libpng -qt-libjpeg -opengl desktop -qt-freetype -no-qml-debug -no-angle -nomake tests -nomake examples -skip qtwebkit
+```
 
-nmake
-
+3. 编译Qt  
+nmake  
 一个小时左右
 
-nmake install
-
+4. 安装Qt静态库到"D:\qt-static"  
+nmake install  
 6分钟左右
