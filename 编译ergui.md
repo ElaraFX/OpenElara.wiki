@@ -72,12 +72,12 @@ C/C++ => 常规 => 附加包含目录 = E:\T\Elara_SDK_1_9_18\include
 链接器 => 输入 => 附加依赖项 = E:\T\Elara_SDK_1_9_18\lib\liber.lib  
 
 # ergui 文件列表  
-shaders  
-1_High.preset  
-2_Normal.preset  
-3_Fast.preset  
-erconsole.exe  
-ergui.exe  
-liber.dll  
-liber_shader.dll  
+shaders  (Elara SDK/shaders里)  
+1_High.preset  (OpenElara/ergui里)  
+2_Normal.preset  (OpenElara/ergui里)  
+3_Fast.preset  (OpenElara/ergui里)  
+erconsole.exe  (OpenElara/erconsole/release里)  
+ergui.exe  (OpenElara/ergui/release里)  
+liber.dll  (Elara SDK/bin里)  
+liber_shader.dll  (Elara SDK/bin里)  
 
